@@ -45,10 +45,16 @@
       }
     ], "Technical Department":[
       {
-        "title": "Aryan Mohanty",
+        "title": "Rikhil Nellimarla",
         "disc": "Technical Lead",
-        "image": "images/members/2023/Tech-Department/Aryan Mohanty.png",
-        "link": "https://www.linkedin.com/in/aryan-mohanty-230160221"
+        "image": "images/members/2023/Tech-Department/Rikhil.jpg",
+        "link": "https://www.linkedin.com/in/rikhil-nellimarla/"
+      },
+      {
+        "title": "Abhiram Adabala",
+        "disc": "Technical Co-Lead",
+        "image": "images/members/2023/Tech-Department/Abhiram.jpg",
+        "link": "https://www.linkedin.com/in/abhiramadabala/"
       },
       {
         "title": "Soumyadip Chowdhuri",
